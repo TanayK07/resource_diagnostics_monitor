@@ -31,6 +31,7 @@ The motivation, architecture and more can be found on the accompanying pages:
   - [Telegraf config](#telegraf-config)
   - [Collectd config](#collectd-config)
   - [Diagnostics config](#diagnostics-config)
+- [Examples](#examples)
 - [The documentation](#the-documentation)
 
 ## Installation
@@ -257,6 +258,13 @@ The configuration file uses the following format:
 
 The same file is given to both nodes in the bringup launch files. Each node picks up its own
 section by node name.
+
+## Examples
+
+`examples/ros2_pulse_dashboard/` shows the changes the telegraf config needs to also feed a Grafana
+dashboard with [ros2_pulse](https://github.com/TanayK07/ros2_pulse) topic rates. The details are on
+the [Examples](https://bart-van-ingen.github.io/resource_diagnostics_monitor/examples/ros2_pulse_dashboard/)
+page of the docs.
 
 ## The documentation
 

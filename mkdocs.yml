@@ -60,6 +60,9 @@ nav:
   - Motivation: motivation.md
   - Architecture: architecture.md
   - Metric Monitors: metric_monitors.md
+  - Examples:
+      - examples/index.md
+      - Grafana dashboard with ros2_pulse: examples/ros2_pulse_dashboard.md
   - Learnings: 
       - learnings/index.md
       - Build Command & Clang: learnings/clang_compiler.md
